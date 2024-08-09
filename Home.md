@@ -11,7 +11,10 @@
 #### Sebastián Gómez Valencia
 Soy Sebastián Gómez Valencia, estudiante de 8vo semestre de Ingeniería de Sistemas con énfasis en analítica de datos, inteligencia artificial (IA) y aprendizaje automático (ML). He participado en proyectos empresariales con Bavaria, Uber y Encora. Además, disfruto de la salsa caleña.
 
+### Santiago Lemus Vallejo
+[![file.jpg](https://i.postimg.cc/yNVw105C/file.jpg)](https://postimg.cc/LJbyvg2x)
 
+Soy Santiago Lemus Vallejo, estudio Ingeniería de Sistemas en la Pontifica Universidad Javeriana, actualmente cursando 6.º Semestre, apasiaonado por la ciberseguridad, inteligencia Artificial y Automatización. 
 
 ***
 
