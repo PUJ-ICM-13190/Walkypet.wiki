@@ -17,7 +17,8 @@ Soy Sebastián Gómez Valencia, estudiante de 8vo semestre de Ingeniería de Sis
 Soy Santiago Lemus Vallejo, estudio Ingeniería de Sistemas en la Pontifica Universidad Javeriana, actualmente cursando 6.º Semestre, apasiaonado por la ciberseguridad, inteligencia Artificial y Automatización. 
 
 ### Andrés Felipe Quiroga
-![Andrés Quiroga Foto](../images/quirogama.jpg)
+<img src="https://i.postimg.cc/KzxWRC7C/Whats-App-Image-2024-08-09-at-2-49-51-PM.jpg" alt="Andrés Quiroga" width="200" height="200">
+
 
 Soy Andrés Felipe Quiroga, estudiante de 6.º semestre de Ingeniería de Sistemas con interés en desarrollo web y gestión de bases de datos. Amante de la pizza y los gatos.
 
