@@ -22,6 +22,10 @@ Soy Santiago Lemus Vallejo, estudio Ingeniería de Sistemas en la Pontifica Univ
 
 Soy Andrés Felipe Quiroga, estudiante de 6.º semestre de Ingeniería de Sistemas con interés en desarrollo web y gestión de bases de datos. Amante de la pizza y los gatos.
 
+
+### Andrés Florez
+
+
 ***
 
 * Sección de entregables con:
