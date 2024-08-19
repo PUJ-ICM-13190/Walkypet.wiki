@@ -25,7 +25,7 @@ Soy Andrés Felipe Quiroga, estudiante de 6.º semestre de Ingeniería de Sistem
 
 ### Andrés Florez
 
-Soy estudiante de 6 semestre de Ingenieria de sistemas en la Pontifica Universidad Javeriana, interesado principalmente en desarrollo de software e inteligencia artificial.
+Soy estudiante de 6.º semestre de Ingenieria de sistemas en la Pontifica Universidad Javeriana, interesado principalmente en desarrollo de software e inteligencia artificial.
 
 ***
 
