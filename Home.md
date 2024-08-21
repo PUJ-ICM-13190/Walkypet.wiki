@@ -7,8 +7,8 @@
 * Integrantes, foto, mini biografía
 
 
-#### Sebastián Gómez Valencia
-![](https://ibb.co/yP1v7sw)
+### Sebastián Gómez Valencia
+[![DSC-0989-Perfect365.jpg](https://i.postimg.cc/L4CyqtTT/DSC-0989-Perfect365.jpg)](https://postimg.cc/23WdMBgb)
 Soy Sebastián Gómez Valencia, estudiante de 8vo semestre de Ingeniería de Sistemas con énfasis en analítica de datos, inteligencia artificial (IA) y aprendizaje automático (ML). He participado en proyectos empresariales con Bavaria, Uber y Encora. Además, disfruto de la salsa caleña.
 
 ### Santiago Lemus Vallejo
