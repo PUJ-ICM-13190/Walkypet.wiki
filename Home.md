@@ -29,6 +29,12 @@ Soy Andrés Felipe Quiroga, estudiante de 6.º semestre de Ingeniería de Sistem
 
 Soy estudiante de 6.º semestre de Ingenieria de sistemas en la Pontifica Universidad Javeriana, interesado principalmente en desarrollo de software e inteligencia artificial.
 
+### Juan Andrés Vásquez
+<img src="https://i.postimg.cc/qRZpPHq9/Whats-App-Image-2024-08-06-at-5-10-15-PM.jpg" alt="Juan Andrés Vásquez" width="180" height="200">
+
+
+Soy Juan Andrés Vásquez Velasco, soy estudiante de 6.º semestre de Ingeniería de Sistemas. Soy apasionado por la Inteligencia Artificial y Bases de Datos. Mi género de música favorita es el rock y me encanta el arroz con pollo.
+
 ***
 
 * Sección de entregables con:
