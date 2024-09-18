@@ -26,7 +26,7 @@ Soy Andrés Felipe Quiroga, estudiante de 6.º semestre de Ingeniería de Sistem
 
 
 ### Andrés Florez
-<img src="https://i.postimg.cc/7P2TsFVS/Whats-App-Image-2024-09-18-at-2-44-21-PM.jpg" alt="Andrés Florez" width="200" height="300">
+<img src="https://i.postimg.cc/7P2TsFVS/Whats-App-Image-2024-09-18-at-2-44-21-PM.jpg" alt="Andrés Florez" width="200" height="250">
 
 Soy estudiante de 6.º semestre de Ingenieria de sistemas en la Pontifica Universidad Javeriana, interesado principalmente en desarrollo de software e inteligencia artificial.
 
