@@ -38,9 +38,14 @@ Soy Juan Andrés Vásquez Velasco, soy estudiante de 6.º semestre de Ingenierí
 ***
 
 * Sección de entregables con:
-1.  Diagrama de casos de uso inicial del proyecto
+1.  Casos de uso inicial del proyecto
 2. Diagrama de clases inicial del Proyecto
 
+## Entrega 1
+* [Lean Canvas.pdf](https://github.com/user-attachments/files/16448330/Lean.Canvas.pdf)
+* [WalkyPet.pdf](https://github.com/user-attachments/files/16448331/WalkyPet.pdf)
+
+## Entrega 1 - Actualizado
 * [Lean Canvas.pdf](https://github.com/user-attachments/files/16448330/Lean.Canvas.pdf)
 * [WalkyPet.pdf](https://github.com/user-attachments/files/16448331/WalkyPet.pdf)
 
