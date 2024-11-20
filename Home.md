@@ -66,3 +66,14 @@ Soy Juan Andrés Vásquez Velasco, soy estudiante de 6.º semestre de Ingenierí
 * [Casos de Uso del Proyecto](https://github.com/PUJ-ICM-13190/Walkypet/blob/main/Historias%20de%20Usuario.docx)
 * [Diagrama de Clase Actualizado](https://github.com/PUJ-ICM-13190/Walkypet/blob/main/Diagrama%20Actualizado.jpg)
 * [WalkyPet presentación](https://www.canva.com/design/DAGUP3ZeY7w/Cw21COvaAoVtFAmkq63Akg/edit?utm_content=DAGUP3ZeY7w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+## Entrega 3 
+* Sección de entregables con:
+1. Casos de uso del proyecto (Actualizado)
+2. Diagrama de clases del Proyecto (Actualizado)
+3. Presentación (Actualizada)
+
+* [Casos de Uso del Proyecto](https://github.com/PUJ-ICM-13190/Walkypet/blob/main/Historias%20de%20Usuario.docx)
+* [Diagrama de Clase Actualizado](https://github.com/PUJ-ICM-13190/Walkypet/blob/main/Diagrama%20Actualizado.jpg)
+* [WalkyPet presentación](https://www.canva.com/design/DAGW7AprGC0/kk3B8HAey58qLvxi5mHVQQ/edit?utm_content=DAGW7AprGC0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
