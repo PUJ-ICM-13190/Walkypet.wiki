@@ -74,6 +74,6 @@ Soy Juan Andrés Vásquez Velasco, soy estudiante de 6.º semestre de Ingenierí
 3. Presentación (Actualizada)
 
 * [Casos de Uso del Proyecto](https://github.com/PUJ-ICM-13190/Walkypet/blob/main/Historias%20de%20Usuario.docx)
-* [Diagrama de Clase Actualizado](https://github.com/PUJ-ICM-13190/Walkypet/blob/main/Diagrama%20Actualizado.jpg)
+* [Diagrama de Clase Actualizado](https://github.com/PUJ-ICM-13190/Walkypet/blob/main/Diagrama%20Clases%20Entrega%203.jpg)
 * [WalkyPet presentación](https://www.canva.com/design/DAGW7AprGC0/kk3B8HAey58qLvxi5mHVQQ/edit?utm_content=DAGW7AprGC0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
